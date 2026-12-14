@@ -1,364 +1,151 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CO">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Dr. Daniel Andrés Torres López | Otorrinolaringólogo en Villavicencio</title>
-    <meta name="description" content="Consulta especializada en Otorrinolaringología en Villavicencio con el Dr. Daniel Andrés Torres López. Atención de oído, nariz, garganta, vértigo y cirugía nasal en Edificio Torre 33.">
-    
-    <!-- Cabecera de Seguridad Content-Security-Policy (CSP) -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' https://i.imgur.com data:; script-src 'self'; connect-src 'self';">
+    <meta name="description" content="Consulta de otorrinolaringología en Villavicencio con el Dr. Daniel Andrés Torres López. Oído, nariz, garganta, vértigo y ronquidos, en niños y adultos. Edificio Torre 33.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; script-src 'self'; frame-src https://www.google.com">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-
-    <!-- Google Fonts: Inter Tight & Inter -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:title" content="Dr. Daniel Andrés Torres López, otorrinolaringólogo">
+    <meta property="og:description" content="Consulta de oído, nariz y garganta para niños y adultos en Villavicencio.">
+    <meta property="og:url" content="https://jhonpinzon18.github.io/DR.Daniel-Torres/">
+    <meta property="og:image" content="https://jhonpinzon18.github.io/DR.Daniel-Torres/img/vista-previa.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    
-    <!-- FontAwesome Icons con Subresource Integrity (SRI) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    
-    <!-- Archivo de Estilos Separado -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
 </head>
 <body>
+    <a class="saltar" href="#contenido">Ir al contenido</a>
 
-    <!-- Announcement Bar -->
-    <div class="announcement-bar">
-        <span><i class="fa-solid fa-hospital-user"></i> Edificio Torre 33, Consultorio 702 — Villavicencio</span>
-        <a href="https://wa.me/573225241606?text=Hola%20Dr.%20Daniel,%20deseo%20informaci%C3%B3n%20sobre%20una%20consulta" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Escríbenos al WhatsApp</a>
-    </div>
-
-    <!-- Top Navigation -->
-    <header class="site-header">
-        <a href="#inicio" class="logo" aria-label="Dr. Daniel Andrés Torres López, inicio">Dr. Daniel Andrés Torres López</a>
-        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-navigation">
-            <span></span><span></span><span></span>
-        </button>
-        <nav id="primary-navigation" class="primary-navigation" aria-label="Navegación principal">
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#trayectoria">Perfil</a></li>
-                <li><a href="#servicios">Especialidades</a></li>
-                <li><a href="#ubicacion">Consultorio</a></li>
-                <li><a href="#resenas">Opiniones</a></li>
-                <li><a href="#citas" class="nav-cta">Agendar cita</a></li>
-            </ul>
+    <header class="cabecera">
+        <a class="marca" href="#inicio">Dr. Daniel Torres <span>Otorrinolaringología</span></a>
+        <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+        <nav id="menu" aria-label="Navegación principal">
+            <a href="#servicios">Motivos de consulta</a>
+            <a href="#trayectoria">El doctor</a>
+            <a href="#ubicacion">Consultorio</a>
+            <a href="#resenas">Opiniones</a>
+            <a href="#preguntas">Preguntas</a>
+            <a class="boton" href="#citas">Agendar cita</a>
         </nav>
-        <a href="#citas" class="mobile-cta">Agendar cita</a>
     </header>
 
-    <!-- Hero Section -->
-    <section id="inicio" class="hero" style="max-width: 1280px; margin: 0 auto; padding: 0;">
-        <div class="hero-dark">
-            <span class="hero-eyebrow"><i class="fa-solid fa-user-doctor"></i> Otorrinolaringología · Villavicencio</span>
-            <h1>Cuidar tu oído, nariz y garganta es cuidar tu bienestar.</h1>
-            <p>Atención especializada para niños y adultos, con una valoración cercana y orientada a las necesidades de cada paciente.</p>
-            
-            <!-- Contenedor alineado y simétrico para los botones del Hero -->
-            <div style="display: flex; flex-direction: column; gap: 14px; width: 100%; max-width: 320px;">
-                <a href="https://www.doctoralia.co/perfil/daniel-andres-torres-lopez#address-id=79602&is-online-only=false&filters%5Bspecializations%5D%5B%5D=49" target="_blank" rel="noopener noreferrer" class="pill-btn-outline" style="width: 100%; text-align: center; display: flex; justify-content: center; align-items: center; padding: 14px 20px; border-radius: 50px; box-sizing: border-box;">
-                    <i class="fa-regular fa-calendar-check" style="margin-right: 8px;"></i> Agendar en Doctoralia
-                </a>
-                <a href="https://wa.me/573225241606?text=Hola%20Dr.%20Daniel,%20deseo%20agendar%20una%20cita%20m%C3%A9dica" target="_blank" rel="noopener noreferrer" class="pill-btn-whatsapp" style="width: 100%; text-align: center; display: flex; justify-content: center; align-items: center; padding: 14px 20px; border-radius: 50px; box-sizing: border-box;">
-                    <i class="fa-brands fa-whatsapp" style="margin-right: 8px;"></i> Consultar por WhatsApp
-                </a>
-            </div>
-        </div>
-        <div class="hero-light">
-            <div class="doctor-card-frame">
-                <img src="https://i.imgur.com/PovbC6z.jpg" alt="Dr. Daniel Andrés Torres López, médico otorrinolaringólogo" referrerpolicy="no-referrer" fetchpriority="high">
-                <div class="doctor-card-info">
-                    <h3>Dr. Daniel Andrés Torres López</h3>
-                    <p>Médico Otorrinolaringólogo</p>
+    <main id="contenido">
+        <section id="inicio" class="portada">
+            <div class="portada-texto">
+                <p class="especialidad">Otorrinolaringólogo en Villavicencio</p>
+                <h1>Dr. Daniel Andrés Torres López</h1>
+                <p class="entrada">Cuidar su oído, su nariz y su garganta es cuidar su bienestar. Consulta para niños, adultos y adultos mayores.</p>
+                <div class="acciones">
+                    <a class="boton" href="https://www.doctoralia.co/perfil/daniel-andres-torres-lopez" target="_blank" rel="noopener noreferrer">Agendar cita</a>
+                    <a class="boton borde" href="https://wa.me/573225241606?text=Hola%2C%20deseo%20agendar%20una%20cita%20con%20el%20Dr.%20Daniel%20Torres" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
                 </div>
+                <p class="dato">Edificio Torre 33, Torre A, consultorio 702. Lunes a viernes con cita previa.</p>
             </div>
-        </div>
-    </section>
+            <img src="img/dr-daniel-torres.jpg" width="1100" height="1142" alt="Dr. Daniel Andrés Torres López con bata médica y fonendoscopio" fetchpriority="high">
+        </section>
 
-    <!-- Sobre Mí / Trayectoria -->
-    <section id="trayectoria">
-        <div class="section-header">
-            <h2>Trayectoria Profesional</h2>
-            <p>Especialista dedicado al diagnóstico y tratamiento avanzado de patologías de oído, nariz, senos paranasales y garganta.</p>
-        </div>
-        <div class="about-grid">
-            <div class="about-content">
-                <h3>Compromiso con su bienestar respiratorio y sensorial</h3>
-                <p>El <strong>Dr. Daniel Andrés Torres López</strong> cuenta con amplia experiencia clínica brindando soluciones diagnósticas y quirúrgicas eficientes. Su práctica se caracteriza por una valoración rigurosa y un trato cálido, adaptado a cada etapa de la vida.</p>
-                <p>Especialista enfocado en resolver afecciones desde infecciones recurrentes y problemas de audición hasta trastornos complejos de la voz, ronquidos y cirugía nasal.</p>
-                
-                <div class="stats-row">
-                    <div class="stat-box">
-                        <div class="number">+10k</div>
-                        <div class="label">Pacientes Atendidos</div>
-                    </div>
-                    <div class="stat-box">
-                        <div class="number">100%</div>
-                        <div class="label">Enfoque Humano</div>
-                    </div>
-                    <div class="stat-box">
-                        <div class="number">24/7</div>
-                        <div class="label">Agenda Online</div>
-                    </div>
+        <ul class="credenciales" aria-label="Títulos del doctor">
+            <li><strong>Especialista en Otorrinolaringología</strong> Universidad Católica de Córdoba, Argentina</li>
+            <li><strong>Médico y cirujano</strong> Universidad del Valle, Colombia</li>
+        </ul>
+
+        <section id="servicios" class="banda">
+            <div class="titulo">
+                <h2>¿Qué le está molestando?</h2>
+                <p>Estos son los motivos de consulta que atiende el doctor. Busque el que más se parezca a lo que siente.</p>
+            </div>
+            <ul class="motivos">
+                <li><h3>Oigo menos o siento el oído tapado</h3><p><strong>Otología y audición.</strong> Pérdida auditiva, infecciones de oído y limpieza especializada.</p></li>
+                <li><h3>Me mareo o todo me da vueltas</h3><p><strong>Vértigo y mareo.</strong> Diagnóstico de la causa y tratamiento.</p></li>
+                <li><h3>Respiro mal por la nariz</h3><p><strong>Nariz y senos paranasales.</strong> Rinitis alérgica, desviación septal, sinusitis crónica y cirugía endoscópica nasal.</p></li>
+                <li><h3>Ronco o no descanso al dormir</h3><p><strong>Ronquidos y apnea del sueño.</strong> Estudio y tratamiento de los trastornos respiratorios nocturnos.</p></li>
+                <li><h3>Llevo tiempo con la voz ronca</h3><p><strong>Laringología y voz.</strong> Cuerdas vocales, disfonías y problemas para tragar.</p></li>
+                <li><h3>Mi hijo se enferma seguido del oído o la garganta</h3><p><strong>Otorrinolaringología pediátrica.</strong> Amígdalas, adenoides, otitis y problemas respiratorios.</p></li>
+                <li><h3>Mi papá o mi mamá ya no oye bien</h3><p><strong>Adulto mayor.</strong> Pérdida auditiva relacionada con la edad y otras afecciones frecuentes.</p></li>
+                <li class="duda"><h3>No sé si debo consultar</h3><p>Cuéntenos qué siente y le ayudamos a agendar. <a href="https://wa.me/573225241606?text=Hola%2C%20tengo%20una%20duda%20antes%20de%20agendar" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a></p></li>
+            </ul>
+        </section>
+
+        <section id="trayectoria" class="banda azul">
+            <div class="doctor">
+                <h2>Una valoración rigurosa, explicada con calma</h2>
+                <div>
+                    <p>El Dr. Daniel Andrés Torres López es médico especialista en otorrinolaringología. Diagnostica y trata enfermedades del oído, la nariz, los senos paranasales y la garganta.</p>
+                    <p>Atiende desde infecciones recurrentes y problemas de audición hasta trastornos de la voz, ronquidos y cirugía nasal, con un trato cercano y adaptado a cada edad.</p>
                 </div>
             </div>
+            <div class="formacion">
+                <h3>Formación</h3>
+                <ol>
+                    <li><span>2010</span><p><strong>Médico y cirujano</strong><br>Universidad del Valle, Cali</p></li>
+                    <li><span>2020</span><p><strong>Especialista en Otorrinolaringología</strong><br>Universidad Católica de Córdoba, Argentina<br>Título convalidado en Colombia</p></li>
+                </ol>
+            </div>
+            <ol class="pasos" aria-label="Cómo es su consulta">
+                <li><h3>Antes de la cita</h3><p>Reserve en Doctoralia o por WhatsApp. Tenga a mano sus exámenes previos y la lista de medicamentos que toma.</p></li>
+                <li><h3>Durante la consulta</h3><p>El doctor escucha sus síntomas, revisa sus antecedentes y examina la zona que le molesta.</p></li>
+                <li><h3>Después</h3><p>Usted sale con una explicación de lo que encontró el doctor y de los pasos que siguen.</p></li>
+            </ol>
+        </section>
+
+        <section id="ubicacion" class="consultorio">
+            <div class="consultorio-texto">
+                <h2>El consultorio</h2>
+                <dl>
+                    <div><dt>Dirección</dt><dd>Edificio Torre 33, Torre A, consultorio 702<br>Villavicencio, Meta</dd></div>
+                    <div><dt>Horario</dt><dd>Lunes a viernes, jornada continua con cita previa</dd></div>
+                    <div><dt>Teléfono y WhatsApp</dt><dd><a href="tel:+573225241606">322 524 1606</a></dd></div>
+                    <div><dt>Acceso</dt><dd>Fácil acceso y parqueadero</dd></div>
+                </dl>
+                <a class="boton borde" href="https://maps.app.goo.gl/8F2wF8mUPGJD1FVr8" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+            </div>
+            <iframe src="https://www.google.com/maps?q=4.1452037,-73.6354313&amp;z=16&amp;hl=es&amp;output=embed" title="Mapa con la ubicación del consultorio" loading="lazy"></iframe>
+        </section>
+
+        <section id="resenas" class="banda opiniones">
             <div>
-                <div style="background: var(--color-paper); border: 1px solid var(--color-mist); border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(15, 43, 92, 0.08);">
-                    <img src="https://i.imgur.com/XWZDFNx.jpg" alt="Dr. Daniel Andrés Torres López en Consultorio" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 300px; object-fit: cover; display: block;">
-                    <div style="padding: 24px; background: var(--color-deep-teal); color: var(--color-paper); text-align: center;">
-                        <h4 style="color: var(--color-mint-pulse); font-size: 20px; margin-bottom: 6px;">Especialista Certificado</h4>
-                        <p style="font-size: 14px; color: var(--color-bone);">Registro médico verificado y alta especialización en otorrinolaringología.</p>
-                    </div>
-                </div>
+                <h2>La opinión de los pacientes</h2>
+                <p>Las reseñas están en Google, donde cualquier persona puede leerlas. Si ya consultó con el doctor, su experiencia ayuda a otros pacientes.</p>
             </div>
-        </div>
-    </section>
+            <a class="boton borde" href="https://maps.app.goo.gl/8F2wF8mUPGJD1FVr8" target="_blank" rel="noopener noreferrer">Leer u opinar en Google</a>
+        </section>
 
-    <!-- Servicios Especializados con Tarjetas Interactivas 3D -->
-    <section id="servicios" style="background-color: var(--color-bone);">
-        <div class="section-header">
-            <h2>Servicios Especializados</h2>
-            <p>Soluciones eficientes y diagnósticos precisos para pacientes pediátricos, adultos y adultos mayores.</p>
-        </div>
-        <div class="services-grid-flip">
-            
-            <!-- Servicio 1 -->
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <div class="service-icon"><i class="fa-solid fa-ear-deaf"></i></div>
-                        <h4>Otología y Audición</h4>
-                        <span class="flip-hint">Toca o pasa el cursor <i class="fa-solid fa-rotate"></i></span>
-                    </div>
-                    <div class="flip-card-back">
-                        <h4>Otología y Audición</h4>
-                        <p>Diagnóstico y tratamiento de hipoacusia, infecciones de oído, vértigo, mareos y limpieza especializada.</p>
-                    </div>
-                </div>
+        <section id="preguntas" class="banda gris preguntas">
+            <h2>Preguntas frecuentes</h2>
+            <div>
+                <details open><summary>¿Cómo agendo una cita?</summary><p>Puede elegir fecha y hora en Doctoralia, o escribir al WhatsApp 322 524 1606.</p></details>
+                <details><summary>¿Cuánto cuesta la consulta y qué medios de pago reciben?</summary><p>Escríbanos por WhatsApp y le confirmamos el valor y las formas de pago antes de agendar.</p></details>
+                <details><summary>¿El doctor atiende niños?</summary><p>Sí. Atiende amígdalas, adenoides, otitis y problemas respiratorios en niños.</p></details>
+                <details><summary>¿Necesito cita o puedo llegar directamente?</summary><p>La atención es con cita previa, de lunes a viernes.</p></details>
+                <details><summary>¿Y si es una urgencia?</summary><p>Si tiene dificultad para respirar o un sangrado que no se detiene, vaya al servicio de urgencias más cercano. No espere una cita.</p></details>
             </div>
+        </section>
 
-            <!-- Servicio 2 -->
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <div class="service-icon"><i class="fa-solid fa-head-side-mask"></i></div>
-                        <h4>Cirugía Nasal y Sinusal</h4>
-                        <span class="flip-hint">Toca o pasa el cursor <i class="fa-solid fa-rotate"></i></span>
-                    </div>
-                    <div class="flip-card-back">
-                        <h4>Cirugía Nasal y Sinusal</h4>
-                        <p>Tratamiento integral para rinitis alérgica, desviación septal, sinusitis crónica y cirugía endoscópica nasal.</p>
-                    </div>
-                </div>
+        <section id="citas" class="banda azul cierre">
+            <h2>Agende su cita</h2>
+            <p>Elija fecha y hora en Doctoralia, o escríbanos y le ayudamos a coordinarla.</p>
+            <div class="acciones">
+                <a class="boton claro" href="https://www.doctoralia.co/perfil/daniel-andres-torres-lopez" target="_blank" rel="noopener noreferrer">Agendar en Doctoralia</a>
+                <a class="boton borde" href="https://wa.me/573225241606?text=Hola%2C%20deseo%20agendar%20una%20cita%20con%20el%20Dr.%20Daniel%20Torres" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
             </div>
+        </section>
+    </main>
 
-            <!-- Servicio 3 -->
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <div class="service-icon"><i class="fa-solid fa-lungs"></i></div>
-                        <h4>Ronquidos y Apnea del Sueño</h4>
-                        <span class="flip-hint">Toca o pasa el cursor <i class="fa-solid fa-rotate"></i></span>
-                    </div>
-                    <div class="flip-card-back">
-                        <h4>Ronquidos y Apnea del Sueño</h4>
-                        <p>Estudio y soluciones efectivas para trastornos respiratorios durante el descanso nocturno.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Servicio 4 -->
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <div class="service-icon"><i class="fa-solid fa-child"></i></div>
-                        <h4>Otorrinolaringología Pediátrica</h4>
-                        <span class="flip-hint">Toca o pasa el cursor <i class="fa-solid fa-rotate"></i></span>
-                    </div>
-                    <div class="flip-card-back">
-                        <h4>Otorrinolaringología Pediátrica</h4>
-                        <p>Atención especializada y paciente para amígdalas, adenoides, otitis infantiles y problemas respiratorios en niños.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Servicio 5 -->
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <div class="service-icon"><i class="fa-solid fa-microphone-lines"></i></div>
-                        <h4>Laringología y Voz</h4>
-                        <span class="flip-hint">Toca o pasa el cursor <i class="fa-solid fa-rotate"></i></span>
-                    </div>
-                    <div class="flip-card-back">
-                        <h4>Laringología y Voz</h4>
-                        <p>Evaluación de cuerdas vocales, ronquera persistente, disfonías y problemas de deglución.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Servicio 6 -->
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <div class="service-icon"><i class="fa-solid fa-stethoscope"></i></div>
-                        <h4>Diagnóstico Geriátrico</h4>
-                        <span class="flip-hint">Toca o pasa el cursor <i class="fa-solid fa-rotate"></i></span>
-                    </div>
-                    <div class="flip-card-back">
-                        <h4>Diagnóstico Geriátrico</h4>
-                        <p>Cuidado especializado en la pérdida auditiva relacionada con la edad y patologías frecuentes en adultos mayores.</p>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Ubicación y Consultorio -->
-    <section id="ubicacion" style="position: relative; overflow: hidden; border-radius: 24px; max-width: 1240px; margin: 40px auto; padding: 80px 40px;">
-        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-image: linear-gradient(rgba(15, 43, 92, 0.45), rgba(15, 43, 92, 0.55)), url('https://i.imgur.com/u67uJeo.jpg'); background-size: cover; background-position: center; filter: blur(1px); transform: scale(1.05); z-index: -1;"></div>
-
-        <div class="section-header" style="color: #ffffff; position: relative; z-index: 1;">
-            <h2 style="color: #ffffff;">Ubicación del Consultorio</h2>
-            <p style="color: var(--color-bone);">Instalaciones modernas y cómodas diseñadas para brindarle la mejor experiencia médica.</p>
-        </div>
-        
-        <div class="location-grid" style="position: relative; z-index: 1;">
-            <div class="location-info" style="background: rgba(255, 255, 255, 0.95); padding: 40px; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.3);">
-                <h3 style="color: var(--color-deep-teal);">Edificio Torre 33</h3>
-                
-                <div class="location-detail-item">
-                    <i class="fa-solid fa-location-dot"></i>
-                    <div>
-                        <h5>Dirección</h5>
-                        <p>Torre A, Consultorio 702, Villavicencio, Meta, Colombia</p>
-                    </div>
-                </div>
-
-                <div class="location-detail-item">
-                    <i class="fa-solid fa-phone"></i>
-                    <div>
-                        <h5>Teléfono de Contacto</h5>
-                        <p style="margin-bottom: 4px; color: var(--color-ink); font-weight: 500;">322 5241606</p>
-                        <a href="https://wa.me/573225241606?text=Hola%20Dr.%20Daniel,%20deseo%20agendar%20una%20cita%20o%20consultar%20informaci%C3%B3n" target="_blank" rel="noopener noreferrer" class="whatsapp-contact-box">
-                            <i class="fa-brands fa-whatsapp"></i> Enviar Mensaje por WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <div class="location-detail-item">
-                    <i class="fa-solid fa-clock"></i>
-                    <div>
-                        <h5>Horarios de Atención</h5>
-                        <p>Lunes a Viernes: Jornada continua previa cita asignada.</p>
-                    </div>
-                </div>
-
-                <a href="https://maps.app.goo.gl/8F2wF8mUPGJD1FVr8" target="_blank" rel="noopener noreferrer" class="pill-btn-filled" style="margin-top: 10px; display: inline-flex; align-items: center; gap: 10px;">
-                    <i class="fa-solid fa-map-location-dot"></i> Ver en Google Maps
-                </a>
-            </div>
-
-            <div class="clinic-gallery">
-                <div class="clinic-photo" style="background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px);">
-                    <i class="fa-solid fa-building-user"></i>
-                    <span>Recepción y Sala de Espera</span>
-                </div>
-                <div class="clinic-photo" style="background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px);">
-                    <i class="fa-solid fa-stethoscope"></i>
-                    <span>Consultorio Equipado</span>
-                </div>
-                <div class="clinic-photo" style="background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px);">
-                    <i class="fa-solid fa-hand-holding-medical"></i>
-                    <span>Tecnología Diagnóstica</span>
-                </div>
-                <div class="clinic-photo" style="background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px);">
-                    <i class="fa-solid fa-square-parking"></i>
-                    <span>Fácil Acceso y Parqueadero</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Agendamiento Doctoralia y WhatsApp -->
-    <section id="citas">
-        <div class="doctoralia-banner" style="background-image: linear-gradient(rgba(15,43,92,0.9), rgba(15,43,92,0.95)), url('https://i.imgur.com/XWZDFNx.jpg'); background-size: cover; background-position: center;">
-            <div class="doctoralia-text">
-                <h3>Agende su cita de forma rápida y segura</h3>
-                <p>Reserve su espacio directamente a través del perfil oficial en Doctoralia o escríbanos de inmediato a nuestro WhatsApp para coordinar su atención.</p>
-            </div>
-            <div style="display: flex; flex-direction: column; gap: 12px; min-width: 220px;">
-                <a href="https://www.doctoralia.co/perfil/daniel-andres-torres-lopez#address-id=79602&is-online-only=false&filters%5Bspecializations%5D%5B%5D=49" target="_blank" rel="noopener noreferrer" class="pill-btn-filled" style="background-color: var(--color-paper); color: var(--color-deep-teal); text-align: center;">
-                    Ir a Doctoralia <i class="fa-solid fa-arrow-up-right-from-square" style="margin-left: 6px;"></i>
-                </a>
-                <a href="https://wa.me/573225241606?text=Hola%20Dr.%20Daniel,%20deseo%20agendar%20una%20cita%20m%C3%A9dica" target="_blank" rel="noopener noreferrer" class="pill-btn-whatsapp" style="text-align: center;">
-                    <i class="fa-brands fa-whatsapp" style="margin-right: 6px;"></i> Agendar por WhatsApp
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Reseñas -->
-    <section id="resenas" style="background-color: var(--color-bone);">
-        <div class="section-header">
-            <h2>Reseñas y Opiniones</h2>
-            <p>Conozca las experiencias de nuestros pacientes en Google Maps y deje su comentario.</p>
-        </div>
-
-        <div class="reviews-container">
-            <div class="reviews-list" id="reviewsListContainer">
-                <div class="review-card">
-                    <div class="review-stars">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <div class="review-text">"Excelente atención del Dr. Daniel Torres en Villavicencio. Muy profesional, detallista en el diagnóstico de vértigo y con un trato excepcional."</div>
-                    <div class="reviewer-info">
-                        <span>Andrés Felipe P.</span> • <span class="google-badge"><i class="fa-brands fa-google"></i> Reseña de Google Maps</span>
-                    </div>
-                </div>
-
-                <div class="review-card">
-                    <div class="review-stars">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <div class="review-text">"Llevé a mi hijo por problemas de amígdalas y rinitis. El doctor tiene una paciencia increíble y resolvió todas nuestras dudas. 100% recomendado."</div>
-                    <div class="reviewer-info">
-                        <span>Claudia Milena R.</span> • <span class="google-badge"><i class="fa-brands fa-google"></i> Reseña de Google Maps</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Formulario de Reseñas -->
-            <div class="review-form-card">
-                <h4>Deja tu reseña</h4>
-                <form id="reviewForm">
-                    <div class="form-group">
-                        <label for="reviewerName">Tu Nombre</label>
-                        <input type="text" id="reviewerName" class="form-control" placeholder="Ej. Ana Gómez" maxlength="60" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="reviewerEmail">Correo de Gmail</label>
-                        <input type="email" id="reviewerEmail" class="form-control" placeholder="tucorreo@gmail.com" maxlength="80" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="reviewComment">Comentario u Opinión</label>
-                        <textarea id="reviewComment" class="form-control" placeholder="Escribe tu experiencia con el doctor..." maxlength="500" required></textarea>
-                    </div>
-                    <button type="submit" class="pill-btn-filled" style="width: 100%; text-align: center; border: none; cursor: pointer;">Publicar y Notificar por WhatsApp</button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Dr. Daniel Andrés Torres López - Médico Especialista en Otorrinolaringología. Todos los derechos reservados.</p>
-        <p style="margin-top: 6px; font-size: 13px;">Edificio Torre 33, Torre A, Consultorio 702 — Villavicencio, Meta.</p>
+        <p>© 2026 Dr. Daniel Andrés Torres López, especialista en otorrinolaringología</p>
+        <p>La información de esta página no reemplaza una consulta médica.</p>
     </footer>
 
-    <!-- Archivo de Lógica Separado -->
-    <script src="js/main.js"></script>
+    <div class="barra-movil">
+        <a class="boton" href="https://www.doctoralia.co/perfil/daniel-andres-torres-lopez" target="_blank" rel="noopener noreferrer">Agendar cita</a>
+        <a class="boton borde" href="https://wa.me/573225241606?text=Hola%2C%20deseo%20agendar%20una%20cita%20con%20el%20Dr.%20Daniel%20Torres" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </div>
 </body>
 </html>
