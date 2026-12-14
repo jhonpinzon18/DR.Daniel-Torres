@@ -1,4 +1,31 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // Navegación adaptable: menú desplegable en pantallas pequeñas.
+    const menuToggle = document.querySelector('.menu-toggle');
+    const primaryNavigation = document.querySelector('.primary-navigation');
+
+    if (menuToggle && primaryNavigation) {
+        menuToggle.addEventListener('click', () => {
+            const isOpen = primaryNavigation.classList.toggle('is-open');
+            menuToggle.setAttribute('aria-expanded', String(isOpen));
+            menuToggle.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+        });
+
+        primaryNavigation.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                primaryNavigation.classList.remove('is-open');
+                menuToggle.setAttribute('aria-expanded', 'false');
+                menuToggle.setAttribute('aria-label', 'Abrir menú');
+            });
+        });
+
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape') {
+                primaryNavigation.classList.remove('is-open');
+                menuToggle.setAttribute('aria-expanded', 'false');
+                menuToggle.setAttribute('aria-label', 'Abrir menú');
+            }
+        });
+    }
     const reviewForm = document.getElementById('reviewForm');
     const reviewsContainer = document.getElementById('reviewsListContainer');
 

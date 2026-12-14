@@ -26,45 +26,48 @@
     <!-- Announcement Bar -->
     <div class="announcement-bar">
         <span><i class="fa-solid fa-hospital-user"></i> Edificio Torre 33, Consultorio 702 — Villavicencio</span>
-        <a href="https://wa.me/573138740239?text=Hola%20Dr.%20Daniel,%20deseo%20informaci%C3%B3n%20sobre%20una%20consulta" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Escríbenos al WhatsApp</a>
+        <a href="https://wa.me/573225241606?text=Hola%20Dr.%20Daniel,%20deseo%20informaci%C3%B3n%20sobre%20una%20consulta" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Escríbenos al WhatsApp</a>
     </div>
 
     <!-- Top Navigation -->
-    <header>
-        <a href="#" class="logo">Dr. Daniel Andrés Torres López</a>
-        <nav>
+    <header class="site-header">
+        <a href="#inicio" class="logo" aria-label="Dr. Daniel Andrés Torres López, inicio">Dr. Daniel Andrés Torres López</a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-navigation">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="primary-navigation" class="primary-navigation" aria-label="Navegación principal">
             <ul>
                 <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#trayectoria">Sobre Mí</a></li>
-                <li><a href="#servicios">Servicios</a></li>
-                <li><a href="#ubicacion">Ubicación</a></li>
-                <li><a href="#resenas">Reseñas</a></li>
-                <li><a href="#citas" class="nav-cta">Agendar Cita</a></li>
+                <li><a href="#trayectoria">Perfil</a></li>
+                <li><a href="#servicios">Especialidades</a></li>
+                <li><a href="#ubicacion">Consultorio</a></li>
+                <li><a href="#resenas">Opiniones</a></li>
+                <li><a href="#citas" class="nav-cta">Agendar cita</a></li>
             </ul>
         </nav>
-        <!-- Botón visible en celulares -->
-        <a href="#citas" class="mobile-cta">Agendar Cita</a>
+        <a href="#citas" class="mobile-cta">Agendar cita</a>
     </header>
 
     <!-- Hero Section -->
     <section id="inicio" class="hero" style="max-width: 1280px; margin: 0 auto; padding: 0;">
         <div class="hero-dark">
-            <h1>Excelencia médica en salud auditiva, nasal y de garganta.</h1>
-            <p>Atención integral y especializada para niños, adultos y adultos mayores con tecnología de vanguardia y un enfoque humano en Villavicencio.</p>
+            <span class="hero-eyebrow"><i class="fa-solid fa-user-doctor"></i> Otorrinolaringología · Villavicencio</span>
+            <h1>Cuidar tu oído, nariz y garganta es cuidar tu bienestar.</h1>
+            <p>Atención especializada para niños y adultos, con una valoración cercana y orientada a las necesidades de cada paciente.</p>
             
             <!-- Contenedor alineado y simétrico para los botones del Hero -->
             <div style="display: flex; flex-direction: column; gap: 14px; width: 100%; max-width: 320px;">
                 <a href="https://www.doctoralia.co/perfil/daniel-andres-torres-lopez#address-id=79602&is-online-only=false&filters%5Bspecializations%5D%5B%5D=49" target="_blank" rel="noopener noreferrer" class="pill-btn-outline" style="width: 100%; text-align: center; display: flex; justify-content: center; align-items: center; padding: 14px 20px; border-radius: 50px; box-sizing: border-box;">
-                    Agendar en Doctoralia
+                    <i class="fa-regular fa-calendar-check" style="margin-right: 8px;"></i> Agendar en Doctoralia
                 </a>
-                <a href="https://wa.me/573138740239?text=Hola%20Dr.%20Daniel,%20deseo%20agendar%20una%20cita%20m%C3%A9dica" target="_blank" rel="noopener noreferrer" class="pill-btn-whatsapp" style="width: 100%; text-align: center; display: flex; justify-content: center; align-items: center; padding: 14px 20px; border-radius: 50px; box-sizing: border-box;">
-                    <i class="fa-brands fa-whatsapp" style="margin-right: 8px;"></i> Agendar por WhatsApp
+                <a href="https://wa.me/573225241606?text=Hola%20Dr.%20Daniel,%20deseo%20agendar%20una%20cita%20m%C3%A9dica" target="_blank" rel="noopener noreferrer" class="pill-btn-whatsapp" style="width: 100%; text-align: center; display: flex; justify-content: center; align-items: center; padding: 14px 20px; border-radius: 50px; box-sizing: border-box;">
+                    <i class="fa-brands fa-whatsapp" style="margin-right: 8px;"></i> Consultar por WhatsApp
                 </a>
             </div>
         </div>
         <div class="hero-light">
             <div class="doctor-card-frame">
-                <img src="https://i.imgur.com/PovbC6z.jpg" alt="Dr. Daniel Andrés Torres López" referrerpolicy="no-referrer">
+                <img src="https://i.imgur.com/PovbC6z.jpg" alt="Dr. Daniel Andrés Torres López, médico otorrinolaringólogo" referrerpolicy="no-referrer" fetchpriority="high">
                 <div class="doctor-card-info">
                     <h3>Dr. Daniel Andrés Torres López</h3>
                     <p>Médico Otorrinolaringólogo</p>
@@ -238,7 +241,7 @@
                     <i class="fa-solid fa-phone"></i>
                     <div>
                         <h5>Teléfono de Contacto</h5>
-                        <p style="margin-bottom: 4px; color: var(--color-ink); font-weight: 500;">313 8740239</p>
+                        <p style="margin-bottom: 4px; color: var(--color-ink); font-weight: 500;">322 5241606</p>
                         <a href="https://wa.me/573225241606?text=Hola%20Dr.%20Daniel,%20deseo%20agendar%20una%20cita%20o%20consultar%20informaci%C3%B3n" target="_blank" rel="noopener noreferrer" class="whatsapp-contact-box">
                             <i class="fa-brands fa-whatsapp"></i> Enviar Mensaje por WhatsApp
                         </a>
@@ -290,7 +293,7 @@
                 <a href="https://www.doctoralia.co/perfil/daniel-andres-torres-lopez#address-id=79602&is-online-only=false&filters%5Bspecializations%5D%5B%5D=49" target="_blank" rel="noopener noreferrer" class="pill-btn-filled" style="background-color: var(--color-paper); color: var(--color-deep-teal); text-align: center;">
                     Ir a Doctoralia <i class="fa-solid fa-arrow-up-right-from-square" style="margin-left: 6px;"></i>
                 </a>
-                <a href="https://wa.me/573138740239?text=Hola%20Dr.%20Daniel,%20deseo%20agendar%20una%20cita%20m%C3%A9dica" target="_blank" rel="noopener noreferrer" class="pill-btn-whatsapp" style="text-align: center;">
+                <a href="https://wa.me/573225241606?text=Hola%20Dr.%20Daniel,%20deseo%20agendar%20una%20cita%20m%C3%A9dica" target="_blank" rel="noopener noreferrer" class="pill-btn-whatsapp" style="text-align: center;">
                     <i class="fa-brands fa-whatsapp" style="margin-right: 6px;"></i> Agendar por WhatsApp
                 </a>
             </div>
