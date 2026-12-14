@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://otorrinodanieltorres.com/sitemap.xml
