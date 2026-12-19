@@ -43,7 +43,7 @@
         "telephone": "+57 313 874 0239",
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Edificio Torre 33, Torre A, consultorio 702",
+            "streetAddress": "Calle 33 # 33-34, Edificio Torre 33, Torre A, consultorio 702",
             "addressLocality": "Villavicencio",
             "addressRegion": "Meta",
             "addressCountry": "CO"
@@ -51,7 +51,10 @@
         "geo": { "@type": "GeoCoordinates", "latitude": 4.1452037, "longitude": -73.6354313 },
         "hasMap": "https://maps.app.goo.gl/8F2wF8mUPGJD1FVr8",
         "areaServed": "Villavicencio, Meta",
-        "paymentAccepted": "Particular, medicina prepagada",
+        "paymentAccepted": "Efectivo, tarjeta de crédito",
+        "currenciesAccepted": "COP",
+        "priceRange": "$240.000 - $300.000",
+        "knowsLanguage": ["es", "en"],
         "openingHoursSpecification": [{
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
@@ -77,6 +80,7 @@
         <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
         <nav id="menu" aria-label="Navegación principal">
             <a href="#servicios">Motivos de consulta</a>
+            <a href="#precios">Precios</a>
             <a href="#trayectoria">El doctor</a>
             <a href="#ubicacion">Consultorio</a>
             <a href="#resenas">Opiniones</a>
@@ -103,6 +107,8 @@
         <ul class="credenciales" aria-label="Títulos del doctor">
             <li><strong>Especialista en Otorrinolaringología</strong> Universidad Católica de Córdoba, Argentina</li>
             <li><strong>Médico y cirujano</strong> Universidad del Valle, Colombia</li>
+            <li><strong>707 opiniones en Doctoralia</strong> Calificación promedio de 5 sobre 5</li>
+            <li><strong>Atiende en español e inglés</strong> Registro médico 94542819</li>
         </ul>
 
         <section id="servicios" class="banda">
@@ -122,6 +128,25 @@
             </ul>
         </section>
 
+        <section id="precios" class="banda gris">
+            <div class="titulo">
+                <h2>Precios de la consulta</h2>
+                <p>Valores para pacientes particulares, publicados en Doctoralia. Si tiene medicina prepagada, escríbanos y le confirmamos su cobertura antes de agendar.</p>
+            </div>
+            <table class="tarifas">
+                <caption class="oculto">Precios de consultas y procedimientos</caption>
+                <thead><tr><th scope="col">Servicio</th><th scope="col">Precio</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">Consulta de otorrinolaringología</th><td>$240.000</td></tr>
+                    <tr><th scope="row">Consulta de vértigo y mareo</th><td>$240.000</td></tr>
+                    <tr><th scope="row">Aspiración de oído (limpieza especializada)</th><td>$240.000</td></tr>
+                    <tr><th scope="row">Cauterización de mucosa nasal</th><td>$240.000</td></tr>
+                    <tr><th scope="row">Videonasolaringoscopia</th><td>$300.000</td></tr>
+                </tbody>
+            </table>
+            <p class="nota-precios">Precios en pesos colombianos. Se paga en efectivo o con tarjeta de crédito. Las cirugías, como la adenoidectomía, y el tratamiento de la apnea del sueño se cotizan después de la valoración.</p>
+        </section>
+
         <section id="trayectoria" class="banda azul">
             <div class="doctor">
                 <h2>Una valoración rigurosa, explicada con calma</h2>
@@ -137,6 +162,24 @@
                     <li><span>2020</span><p><strong>Especialista en Otorrinolaringología</strong><br>Universidad Católica de Córdoba, Argentina<br>Título convalidado en Colombia</p></li>
                 </ol>
             </div>
+            <div class="formacion">
+                <h3>Experiencia</h3>
+                <ul class="experiencia">
+                    <li>Hospital Departamental de Villavicencio</li>
+                    <li>Clínica Primavera</li>
+                    <li>Colsanitas y Sanitas EPS</li>
+                    <li>Servimédicos</li>
+                    <li>Centro de Especialistas Somos</li>
+                    <li>Docente de la Universidad Cooperativa de Colombia</li>
+                </ul>
+            </div>
+            <div class="formacion">
+                <h3>Áreas de interés y publicaciones</h3>
+                <div>
+                    <p>Otología, cirugía nasosinusal, laringología y voz, y medicina del sueño.</p>
+                    <p>Autor de un artículo sobre el reflujo laringofaríngeo, que compara la fibronasolaringoscopia con la endoscopia digestiva alta.</p>
+                </div>
+            </div>
             <ol class="pasos" aria-label="Cómo es su consulta">
                 <li><h3>Antes de la cita</h3><p>Reserve en Doctoralia o por WhatsApp. Tenga a mano sus exámenes previos y la lista de medicamentos que toma.</p></li>
                 <li><h3>Durante la consulta</h3><p>El doctor escucha sus síntomas, revisa sus antecedentes y examina la zona que le molesta.</p></li>
@@ -148,9 +191,11 @@
             <div class="consultorio-texto">
                 <h2>El consultorio</h2>
                 <dl>
-                    <div><dt>Dirección</dt><dd>Edificio Torre 33, Torre A, consultorio 702<br>Villavicencio, Meta</dd></div>
+                    <div><dt>Dirección</dt><dd>Calle 33 # 33-34, Edificio Torre 33<br>Torre A, consultorio 702<br>Villavicencio, Meta</dd></div>
                     <div><dt>Horario</dt><dd>Lunes a viernes, de 8:00 a. m. a 6:00 p. m.<br>Con cita previa por WhatsApp o Doctoralia</dd></div>
                     <div><dt>Atención</dt><dd>Pacientes particulares y de medicina prepagada (convenio con todas las prepagadas). No atiende por EPS.</dd></div>
+                    <div><dt>Formas de pago</dt><dd>Efectivo y tarjeta de crédito</dd></div>
+                    <div><dt>Idiomas</dt><dd>Español e inglés</dd></div>
                     <div><dt>Teléfono y WhatsApp</dt><dd><a href="tel:+573138740239">313 874 0239</a></dd></div>
                     <div><dt>Acceso</dt><dd>Fácil acceso y parqueadero</dd></div>
                 </dl>
@@ -162,6 +207,7 @@
         <section id="resenas" class="banda opiniones">
             <div>
                 <h2>La opinión de los pacientes</h2>
+                <p><strong>707 opiniones en Doctoralia, con un promedio de 5 sobre 5.</strong> Los pacientes destacan que el doctor explica con detalle, que es atento durante la consulta y las buenas instalaciones.</p>
                 <p>Las reseñas están en Doctoralia y en Google, donde cualquier persona puede leerlas. Si ya consultó con el doctor, su experiencia ayuda a otros pacientes.</p>
             </div>
             <div class="acciones">
@@ -174,7 +220,7 @@
             <h2>Preguntas frecuentes</h2>
             <div>
                 <details open><summary>¿Cómo agendo una cita?</summary><p>Puede elegir fecha y hora en Doctoralia, o escribir al WhatsApp 313 874 0239.</p></details>
-                <details><summary>¿Cuánto cuesta la consulta y qué medios de pago reciben?</summary><p>Escríbanos por WhatsApp y le confirmamos el valor y las formas de pago antes de agendar.</p></details>
+                <details><summary>¿Cuánto cuesta la consulta y qué medios de pago reciben?</summary><p>La consulta particular de otorrinolaringología cuesta $240.000 y la videonasolaringoscopia $300.000. Puede pagar en efectivo o con tarjeta de crédito. Vea todos los valores en la sección <a href="#precios">Precios</a>.</p></details>
                 <details><summary>¿Atienden por EPS o por medicina prepagada?</summary><p>El doctor atiende pacientes particulares y de medicina prepagada; tiene convenio con todas las prepagadas. No atiende por EPS.</p></details>
                 <details><summary>¿El doctor atiende niños?</summary><p>Sí. Atiende amígdalas, adenoides, otitis y problemas respiratorios en niños.</p></details>
                 <details><summary>¿Necesito cita o puedo llegar directamente?</summary><p>La atención es con cita previa, de lunes a viernes de 8:00 a. m. a 6:00 p. m. Puede pedirla por WhatsApp o en Doctoralia.</p></details>

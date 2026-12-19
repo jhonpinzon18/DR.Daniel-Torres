@@ -132,6 +132,22 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
     .boton { transition: none; }
 }
 
+.tarifas { width: 100%; border-collapse: collapse; }
+.tarifas th, .tarifas td { padding: 18px 0; border-top: 1px solid var(--linea); text-align: left; vertical-align: top; }
+.tarifas thead th { padding-top: 0; border-top: 0; font-size: 15px; font-weight: 400; }
+.tarifas tbody th { color: var(--azul); font-weight: 500; font-size: 19px; }
+.tarifas td { color: var(--azul); font: 500 24px/1.2 var(--titulos); text-align: right; white-space: nowrap; padding-left: 16px; }
+.tarifas tbody tr:last-child > * { border-bottom: 1px solid var(--linea); }
+.tarifas thead th + th { text-align: right; }
+.nota-precios { max-width: 46em; margin-top: 24px; font-size: 16px; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.experiencia { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 4vw; padding: 0; list-style: none; }
+.formacion .experiencia li { display: block; color: #fff; }
+.formacion p + p { margin-top: 12px; }
+.credenciales { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1020px) { .credenciales { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 760px) { .credenciales, .experiencia { grid-template-columns: minmax(0, 1fr); } }
+
 /* Páginas por tema */
 .articulo { max-width: 46em; padding: clamp(40px, 6vw, 80px) var(--margen) clamp(56px, 7vw, 96px); margin: 0 auto; box-sizing: content-box; }
 .migas { margin-bottom: 28px; font-size: 15px; }
