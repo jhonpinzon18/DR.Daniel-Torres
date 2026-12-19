@@ -134,7 +134,6 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
 
 .tarifas { width: 100%; border-collapse: collapse; }
 .tarifas th, .tarifas td { padding: 18px 0; border-top: 1px solid var(--linea); text-align: left; vertical-align: top; }
-
 .tarifas thead th { padding-top: 0; border-top: 0; font-size: 15px; font-weight: 400; }
 .tarifas tbody th { color: var(--azul); font-weight: 500; font-size: 19px; }
 .tarifas td { color: var(--azul); font: 500 24px/1.2 var(--titulos); text-align: right; white-space: nowrap; padding-left: 16px; }
